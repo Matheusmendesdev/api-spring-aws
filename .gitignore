@@ -13,3 +13,5 @@ apiterra/target/
 *.class
 *.jar
 EOF
+terraform/terraform.tfstate
+terraform/terraform.tfstate.backup
